@@ -1,0 +1,28 @@
+body{
+    margin: 20px;
+}
+
+.shnchn{
+    width: 150px;
+    border-radius: 13px;
+    background-color: gold;
+}
+.card{
+    width: 400px;
+    display: flex;
+    margin: 200px auto 0px auto;
+    justify-content: space-around;
+    border-bottom: 5px solid gold;
+    border-left: 5px solid gold;
+    padding: 20px;
+    background-color: crimson;
+}
+h4{
+    font-style: italic;
+}
+.names{
+    margin-left: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: gold;
+}
